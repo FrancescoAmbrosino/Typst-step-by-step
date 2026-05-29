@@ -1,0 +1,7 @@
+# Compiled PDFs — regenerate locally
+*.pdf
+
+# OS / editor noise
+.DS_Store
+.vscode/
+*.swp
